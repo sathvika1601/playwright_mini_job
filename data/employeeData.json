@@ -1,0 +1,10 @@
+{
+    "login": {
+        "username": "Admin",
+        "password": "admin123"
+    },
+    "job": {
+        "jobTitle" : "Automation Tester_01",
+        "jobDesc" : "An Automation Tester is responsible for designing, developing, and executing automated tests to ensure the quality and functionality of software applications."
+    }
+}
